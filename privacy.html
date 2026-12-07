@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleBackup 개인정보처리방침</title>
+<style>body{max-width:40em;margin:2em auto;padding:0 1em;font-family:sans-serif;line-height:1.6}</style>
+</head>
+<body>
+<h1>SimpleBackup 개인정보처리방침</h1>
+<p>시행일: 2026-12-07</p>
+
+<h2>접근하는 Google 사용자 데이터</h2>
+<ul>
+<li>이 앱이 Google Drive에 만든 폴더와 파일 (<code>drive.file</code> 권한). 다른 파일은 접근할 수 없습니다.</li>
+<li>Drive 저장공간의 한도와 사용량, Drive 사용자 식별자(permission ID).</li>
+</ul>
+
+<h2>사용 목적</h2>
+<ul>
+<li>백업 파일과 백업 이력 데이터베이스를 올리고, 오래된 일별 데이터베이스 사본을 삭제합니다.</li>
+<li>이 앱이 올린 파일이 Drive에 남아 있는지 확인하기 위해 해당 파일들의 ID 목록을 조회합니다.</li>
+<li>저장공간 정보는 업로드 전에 남은 공간을 확인하는 데, 식별자는 계정이 바뀌었는지 확인하는 데만 씁니다.</li>
+</ul>
+
+<h2>저장 위치</h2>
+<ul>
+<li>로그인 토큰은 사용자의 PC에만 Windows DPAPI로 암호화해 저장합니다.</li>
+<li>사용자 식별자는 백업 이력 데이터베이스에 저장하며, 이 데이터베이스는 PC의 백업 폴더와 사용자의 Google Drive에 있습니다.</li>
+<li>백업 이력에는 파일 경로, 폴더 경로, PC 이름이 들어갑니다.</li>
+<li>백업 파일은 <strong>별도로 암호화하지 않고</strong> 사용자의 Google Drive에 올립니다.</li>
+</ul>
+
+<h2>공유와 제3자 제공</h2>
+<p>개발자는 서버를 운영하지 않으며, 어떤 사용자 데이터도 받거나 수집하지 않습니다. 데이터는 사용자의 PC와
+Google 사이에서만 전송합니다. 판매, 광고, 분석, 제3자 제공을 하지 않습니다.</p>
+<p>Google API에서 받은 정보의 사용과 전송은 제한적 사용(Limited Use) 요건을 포함한
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+<h2>삭제와 접근 해제</h2>
+<ul>
+<li>앱에서 로그아웃하면 PC의 로그인 토큰이 삭제됩니다.</li>
+<li><a href="https://myaccount.google.com/permissions">Google 계정 권한 페이지</a>에서 앱의 접근 권한을 해제할 수 있습니다.</li>
+<li>Drive의 <code>RtBackup_&lt;PC 이름&gt;</code> 폴더, PC의 백업 폴더, <code>%LocalAppData%\RtBackup</code> 폴더를 지우면 저장한 데이터가 삭제됩니다.</li>
+</ul>
+
+<h2>문의</h2>
+<p>usjung97@gmail.com</p>
+
+<hr>
+<div lang="en">
+<h2>Privacy Policy (summary)</h2>
+<p>SimpleBackup accesses only the files and folders it creates in your Google Drive (<code>drive.file</code>), your
+Drive storage quota and your Drive permission ID. These are used only to upload your backups, check that uploaded files still
+exist, check free space and detect an account change. The login token is stored encrypted on your PC. The permission ID is kept in the backup
+database on your PC and in your own Drive. Backup files are uploaded without additional encryption. The developer
+runs no server and receives no user data; nothing is sold, shared or used for advertising. Use of information
+received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use
+requirements. You can revoke access at any time on your Google Account permissions page.
+Contact: usjung97@gmail.com</p>
+</div>
+</body>
+</html>
